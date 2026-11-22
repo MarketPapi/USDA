@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-15T03:30:52.145909Z",
-  "status": "ok",
+  "last_updated": "2026-11-22T03:48:10.918071Z",
+  "status": "no_refresh",
   "rows_in_latest": 438799,
-  "pairs_refreshed": 45,
+  "pairs_refreshed": 0,
   "failed_pairs_count": 0,
   "message": null
 }
