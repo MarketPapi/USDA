@@ -1,10 +1,10 @@
 {
   "latest_path": "data/latest.parquet",
   "latest_size": 941094,
-  "latest_mtime": 1795925804.1913328,
+  "latest_mtime": 1796531741.2481644,
   "marts_built": [
     "mart_balance_sheet_qty.parquet",
     "mart_map.parquet"
   ],
-  "built_at": "2026-11-29T04:17:23.270870Z"
+  "built_at": "2026-12-06T04:36:14.519339Z"
 }
